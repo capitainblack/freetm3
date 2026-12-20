@@ -1,3 +1,5 @@
+vless://3d9d91c0-0a90-471a-a518-a0ff66a1970a@wwww.qarvian.ir:443?encryption=none&security=tls&sni=cdn.akamai.steamstatic.com&insecure=1&type=ws&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&path=%2F#V%20Team
+vless://3d9d91c0-0a90-471a-a518-a0ff66a1970a@146.75.57.111:443?security=tls&type=ws&path=%2F&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&packetEncoding=xudp&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&sni=cdn.akamai.steamstatic.com&fp=chrome&encryption=none#V%20Team
 vless://6ba68c69-e108-502d-7b1c-e806fbc3cccd@nice.iranapplecenter.com:443?&security=tls&fp=chrome&alpn=h2&sni=ssl.fastly.com&type=xhttp#V%20Team
 vless://296a8396-8f34-1e47-4365-16e9b682e5d7@nice.iranapplecenter.com:443?sni=speedtest.net&alpn=h2&fp=ios&security=tls#V%20Team
 vless://bbb537ac-a787-6076-06d4-ef2f5a560068@nice.iranapplecenter.com:443?sni=speedtest.net&alpn=h2&fp=ios&security=tls#V%20Team
@@ -1147,6 +1149,7 @@ vless://f7a9b27c-fd3c-4177-9f66-8be4dd726d0b@perplexity.com:443?&security=tls&fl
 vless://54738a40-ae16-442e-95e0-afd20e5e02f6@15telegram.com.zapas.iran.janebicall.ir:2087?alpn=h2,http/1.1,h3&encryption=none&fp=chrome&host=sexy.blaackgame.ir&path=/xnxx&security=tls&sni=sexy.blaackgame.ir&type=ws#V%20Team
 vless://fd6fb48f-b324-4a82-9dcd-f8bdb1bd5301@dee338dd.localip.ir:2087?&security=tls&fp=firefox&alpn=h2&sni=denet1.17e1feeuzi.online&type=xhttp#V%20Team
 vless://599798e2-5eed-40f3-a5cf-cbda9a4baad1@www.whoer.net:443?encryption=none&security=tls&type=ws&path=%2F&sni=v6.bangfw.dpdns.org#V%20Team
+vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@rezblheru5ds.8cznx9eeukls.workers.dev:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F3491f38fc8f6%2Floc-0&host=rezblheru5ds.8cznx9eeukls.workers.dev&packetEncoding=xudp&sni=rezblheru5ds.8cznx9eeukls.workers.dev&fp=unsafe#V%20Team
 vless://29762512-1330-468d-a2f7-215c75affd3d@netcraft.com:2083?security=tls&type=ws&path=/api/v1/payment/verify/9mQ2rL8sKp4xN7&host=camera.tgseenrobo.ir&packetEncoding=xudp&alpn=h2&sni=camera.tgseenrobo.ir&fp=firefox&encryption=none#V%20Team
 vless://ad356e93-cc14-417d-9f4e-32376d03f5b7@www.speedtest.net:2096?&security=tls&sni=com.hozheen.ir&type=ws&headerType=none&host=com.hozheen.ir&path=%2Fws%3Fed#V%20Team
 vless://da988d4c-540f-4719-896e-a878812bad69@ddddddd.260920-1.kdns.fr:443?sni=ddddddd.260920-1.kdns.fr&alpn=http/1.1&fp=android&security=tls#V%20Team
@@ -5605,12 +5608,3 @@ vless://XpnTeam-11@140.248.186.45:443?&security=tls&fp=chrome&alpn=http%2F1.1&sn
 vless://6fda20dc-ef11-4889-a4d3-3e889418d893@69.46.46.63:443?&security=tls&fp=chrome&sni=soli-production-108a.up.railway.app&type=ws&headerType=none&host=soli-production-108a.up.railway.app&path=%2FSideRail%2Fws-zzU4KLWG#V%20Team
 vless://0e470c0c-820d-463e-bee8-46492d214c8e@38.34.190.210:2053?&security=reality&flow=xtls-rprx-vision&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#V%20Team
 vless://08902a33-9968-4e5c-a0fa-52ff6a734eb3@216.24.57.1:2095?path=%2F&security=&encryption=none&host=pSh7BcY-RkLdPzN.BfUgSt.hAe38WqNdKlS-.mZtRpA.YwKe62vFrXqJdN-hPtLyC-SkWzFd.mAnIyAdG7sHaRd.iR&type=httpupgrade#V%20Team
-vless://1cb47241-7a0b-4c21-85b6-b4833772487c@172.64.67.206:2083?sni=io2.nnnr.me&type=ws&host=io2.nnnr.me&path=/trade/bt/student/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560fp=chrome&security=tls#V%20Team
-vless://2470c1c2-c301-4605-bcc9-b1035b290610@render.com:443?&security=tls&fp=chrome&sni=us-cdn.nexavps.com.tr&type=xhttp#V%20Team
-vless://09e23657-9bf9-452d-a529-f58fa5246c3d@199.232.78.159:443?&security=tls&sni=looabfinalndeoijji.global.ssl.fastly.net&type=ws&headerType=none&host=looabfinalndeoijji.global.ssl.fastly.net&path=%2F#V%20Team
-vless://9e769ce1-34be-4e3f-b0a6-823f30eb8f69@209.208.227.150:2096?type=ws&encryption=none&flow=&host=DrOt0Ai1Oq.DeRaKhT.iNfO&path=%2F&security=tls&sni=DrOt0Ai1Oq.DeRaKhT.iNfO#V%20Team
-vless://Iran@69.46.46.207:443?&security=tls&fp=chrome&sni=app-a917ee-f957ee-production.up.railway.app&type=ws&headerType=none&host=app-a917ee-f957ee-production.up.railway.app&path=%2Fws%2FIran#V%20Team
-vless://Default@69.46.46.121:443?&security=tls&fp=chrome&sni=ezaccess1-slv-ezaccess1-de5d.up.railway.app&type=ws&headerType=none&host=ezaccess1-slv-ezaccess1-de5d.up.railway.app&path=%2Fws%2Fvless%2FDefault%3Fed%3D2048#V%20Team
-vless://71ec3908-627e-48e1-6355-977c3772aed9@x4g-production-4b655.up.railway.app:443?encryption=none&security=tls&type=ws&host=x4g-production-4b655.up.railway.app&path=/ws/71ec3908-627e-48e1-6355-977c3772aed9&sni=x4g-production-4b655.up.railway.app&fp=chrome&alpn=http/1.1#V%20Team
-vless://0e36cfc2-66e2-43d9-91b4-a62b26bcfe4c@199.232.78.159:80?&security=tls&sni=7wwwspeedtestnet.global.ssl.fastly.net&type=ws&headerType=none&host=7wwwspeedtestnet.global.ssl.fastly.net&path=%2F#V%20Team
-vless://a13df940-020c-465f-bc89-ee5279b5cd6a@69.84.182.95:443?type=ws&encryption=none&flow=&path=%2Fproxyip%3Dproxyip.us.fxxk.dedyn.io&security=tls&sni=la.kpcloud.eu.org#V%20Team
